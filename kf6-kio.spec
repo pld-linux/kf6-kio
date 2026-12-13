@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeframever	6.32
+%define		kdeframever	6.33
 %define		qtver		5.15.2
 %define		kfname		kio
 
 Summary:	Network transparent access to files and data
 Name:		kf6-%{kfname}
-Version:	6.32.0
+Version:	6.33.0
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/frameworks/%{kdeframever}/%{kfname}-%{version}.tar.xz
-# Source0-md5:	53c194638cf94b28419d4900bc50e5e4
+# Source0-md5:	f1eb15d3e17c7b2c729051accd4c0224
 Patch0:		kio_help-fallback-to-kde4-docs.patch
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Concurrent-devel >= %{qtver}
@@ -303,7 +303,6 @@ rm -rf $RPM_BUILD_ROOT
 %{_datadir}/kf6/searchproviders/gitlab.desktop
 %{_datadir}/kf6/searchproviders/google.desktop
 %{_datadir}/kf6/searchproviders/google_advanced.desktop
-%{_datadir}/kf6/searchproviders/google_code.desktop
 %{_datadir}/kf6/searchproviders/google_groups.desktop
 %{_datadir}/kf6/searchproviders/google_images.desktop
 %{_datadir}/kf6/searchproviders/google_lucky.desktop
